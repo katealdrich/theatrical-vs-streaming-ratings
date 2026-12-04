@@ -121,12 +121,10 @@ Release year was the strongest separator: before 2020, 83% of films were theatri
 
 ## Repository structure
 
-```
-├── Theatrical vs Streaming.ipynb      # Full analysis (R)
-├── Theatrical vs. Streaming.pdf       # Project presentation
-├── images/                  # Figures used in this README
-└── README.md
-```
+- [`Theatrical vs Streaming.ipynb`](Theatrical%20vs%20Streaming.ipynb): full analysis (R)
+- [`Theatrical vs. Streaming Films.pdf`](Theatrical%20vs.%20Streaming%20Films.pdf): project presentation
+- `images/`: figures used in this README
+- `README.md`
 
 ## How to run
 
@@ -136,7 +134,7 @@ Release year was the strongest separator: before 2020, 83% of films were theatri
    install.packages(c("ggplot2", "showtext", "glmnet", "rpart", "rpart.plot",
                       "randomForest", "gbm"))
    ```
-3. Open `Final_Project.ipynb` in Jupyter with an R kernel and run all cells.
+3. Open `Theatrical vs Streaming.ipynb` in Jupyter with an R kernel and run all cells.
 
 Results may differ slightly with a newer download, since TMDB vote counts and popularity change over time.
 
