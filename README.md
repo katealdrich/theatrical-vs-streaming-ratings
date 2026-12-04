@@ -121,8 +121,8 @@ Release year was the strongest separator: before 2020, 83% of films were theatri
 ## Repository structure
 
 ```
-├── Final_Project.ipynb      # Full analysis (R)
-├── presentation.pdf         # Project presentation
+├── Theatrical vs Streaming.ipynb      # Full analysis (R)
+├── Theatrical vs. Streaming.pdf       # Project presentation
 ├── images/                  # Figures used in this README
 └── README.md
 ```
