@@ -115,6 +115,7 @@ Release year was the strongest separator: before 2020, 83% of films were theatri
 - Compare with IMDb and Rotten Tomatoes ratings
 - Use official release-type data for platform labels
 - Track audience engagement over time
+- Include data with an even split of streaming platforms
 
 ---
 
